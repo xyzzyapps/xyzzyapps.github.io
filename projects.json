@@ -7,8 +7,8 @@
     "github": "https://github.com/xyzzyapps",
     "twitter": "https://twitter.com/xyzzyapps",
     "blog": "https://xyzzyapps.link",
-    "repoCount": 77,
-    "pagesCount": 14
+    "repoCount": 85,
+    "pagesCount": 18
   },
   "categories": {
     "compilers": {
@@ -56,22 +56,218 @@
   },
   "repos": [
     {
-      "name": "otto",
-      "description": "otto: The Zero-Filler English Automation Shell & Systems Language (PolyForm Noncommercial 1.0.0)",
+      "name": "tornedo",
+      "description": "Cyclone-like memory-safe systems programming language",
       "category": "compilers",
-      "language": "C",
+      "language": "Go",
       "stars": 0,
-      "url": "https://github.com/xyzzyapps/otto",
-      "homepage": "https://xyzzyapps.github.io/otto/",
-      "githubPage": "https://xyzzyapps.github.io/otto/",
+      "url": "https://github.com/xyzzyapps/tornedo",
+      "homepage": "",
+      "githubPage": null,
+      "hasGithubPage": false,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-08-21T16:51:07Z",
+      "updatedAt": "2026-09-13T16:49:31Z",
+      "tags": [
+        "Go",
+        "compiler"
+      ],
+      "featured": false
+    },
+    {
+      "name": "kineti",
+      "description": "Kineti — Cross-platform C/C++17 2D/3D game engine built with Zig & WebAssembly (includes 3D Table Tennis example)",
+      "category": "sim_games",
+      "language": "HTML",
+      "stars": 0,
+      "url": "https://github.com/xyzzyapps/kineti",
+      "homepage": "https://xyzzyapps.github.io/kineti/",
+      "githubPage": "https://xyzzyapps.github.io/kineti/",
       "hasGithubPage": true,
       "isFork": false,
       "isArchived": false,
-      "createdAt": "2026-11-05T09:32:24Z",
-      "updatedAt": "2026-11-05T10:51:47Z",
+      "createdAt": "2026-12-01T20:54:35Z",
+      "updatedAt": "2026-12-01T20:59:02Z",
+      "tags": [
+        "HTML"
+      ],
+      "featured": true
+    },
+    {
+      "name": "turtlefx",
+      "description": "Modern Logo game renderer in C + raylib with hidden OpenGL 3.3 2D/Retro/3D SDF shaders",
+      "category": "sim_games",
+      "language": "C",
+      "stars": 0,
+      "url": "https://github.com/xyzzyapps/turtlefx",
+      "homepage": "https://xyzzyapps.github.io/turtlefx/",
+      "githubPage": "https://xyzzyapps.github.io/turtlefx/",
+      "hasGithubPage": true,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-11-26T13:03:49Z",
+      "updatedAt": "2026-11-26T13:04:02Z",
       "tags": [
         "C",
-        "compiler"
+        "graphics"
+      ],
+      "featured": true
+    },
+    {
+      "name": "raptor",
+      "description": "A Perl5 subset of Raku in Golang over Moar-vm in go",
+      "category": "compilers",
+      "language": "Go",
+      "stars": 8,
+      "url": "https://github.com/xyzzyapps/raptor",
+      "homepage": "https://xyzzyapps.github.io/raptor/",
+      "githubPage": "https://xyzzyapps.github.io/raptor/",
+      "hasGithubPage": true,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-08-13T19:54:40Z",
+      "updatedAt": "2026-10-29T10:23:54Z",
+      "tags": [
+        "Go",
+        "compiler",
+        "popular"
+      ],
+      "featured": true
+    },
+    {
+      "name": "bassel",
+      "description": "A bessel abastract drum synthesis engine ",
+      "category": "audio_video",
+      "language": "C++",
+      "stars": 1,
+      "url": "https://github.com/xyzzyapps/bassel",
+      "homepage": "",
+      "githubPage": null,
+      "hasGithubPage": false,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-11-25T17:55:06Z",
+      "updatedAt": "2026-11-25T20:46:06Z",
+      "tags": [
+        "C++",
+        "popular"
+      ],
+      "featured": true
+    },
+    {
+      "name": "fftechno",
+      "description": "ffmpeg as a headless DAW: a markdown-driven studio that synthesises techno, trip hop, psychedelic and stoner rock from ffmpeg filtergraphs (and optional samples), with beat-locked music videos.",
+      "category": "audio_video",
+      "language": "Python",
+      "stars": 7,
+      "url": "https://github.com/xyzzyapps/fftechno",
+      "homepage": "",
+      "githubPage": null,
+      "hasGithubPage": false,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-10-10T17:53:19Z",
+      "updatedAt": "2026-11-27T18:57:44Z",
+      "tags": [
+        "Python",
+        "popular"
+      ],
+      "featured": true
+    },
+    {
+      "name": "sdfshow",
+      "description": "An open-source codebase by Xyzzy Apps.",
+      "category": "systems",
+      "language": "Python",
+      "stars": 0,
+      "url": "https://github.com/xyzzyapps/sdfshow",
+      "homepage": "",
+      "githubPage": null,
+      "hasGithubPage": false,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-11-23T16:27:47Z",
+      "updatedAt": "2026-11-23T20:28:58Z",
+      "tags": [
+        "Python"
+      ],
+      "featured": false
+    },
+    {
+      "name": "todo_desktop",
+      "description": "An open-source codebase by Xyzzy Apps.",
+      "category": "systems",
+      "language": "Dart",
+      "stars": 0,
+      "url": "https://github.com/xyzzyapps/todo_desktop",
+      "homepage": "",
+      "githubPage": null,
+      "hasGithubPage": false,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-11-17T18:04:22Z",
+      "updatedAt": "2026-11-17T18:04:34Z",
+      "tags": [
+        "Dart"
+      ],
+      "featured": false
+    },
+    {
+      "name": "darts",
+      "description": "An open-source codebase by Xyzzy Apps.",
+      "category": "systems",
+      "language": "JavaScript",
+      "stars": 0,
+      "url": "https://github.com/xyzzyapps/darts",
+      "homepage": "https://xyzzyapps.github.io/darts/",
+      "githubPage": "https://xyzzyapps.github.io/darts/",
+      "hasGithubPage": true,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-11-10T23:38:55Z",
+      "updatedAt": "2026-11-11T00:40:26Z",
+      "tags": [
+        "JavaScript"
+      ],
+      "featured": true
+    },
+    {
+      "name": "basketball",
+      "description": "An open-source codebase by Xyzzy Apps.",
+      "category": "systems",
+      "language": "Dart",
+      "stars": 0,
+      "url": "https://github.com/xyzzyapps/basketball",
+      "homepage": "https://xyzzyapps.github.io/basketball/",
+      "githubPage": "https://xyzzyapps.github.io/basketball/",
+      "hasGithubPage": true,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-11-09T16:31:50Z",
+      "updatedAt": "2026-11-10T15:56:43Z",
+      "tags": [
+        "Dart"
+      ],
+      "featured": true
+    },
+    {
+      "name": "rasm",
+      "description": "Macros on nasm for readable assembly",
+      "category": "systems",
+      "language": "Go",
+      "stars": 14,
+      "url": "https://github.com/xyzzyapps/rasm",
+      "homepage": "",
+      "githubPage": null,
+      "hasGithubPage": false,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-08-06T12:53:39Z",
+      "updatedAt": "2026-11-10T04:47:48Z",
+      "tags": [
+        "Go",
+        "popular"
       ],
       "featured": true
     },
@@ -88,13 +284,52 @@
       "isFork": false,
       "isArchived": false,
       "createdAt": "2026-11-04T20:51:44Z",
-      "updatedAt": "2026-11-05T09:17:57Z",
+      "updatedAt": "2026-11-05T19:15:46Z",
       "tags": [
         "C",
         "compiler",
         "popular"
       ],
       "featured": true
+    },
+    {
+      "name": "otto",
+      "description": "otto: The Zero-Filler English Automation Shell & Systems Language (PolyForm Noncommercial 1.0.0)",
+      "category": "compilers",
+      "language": "C",
+      "stars": 0,
+      "url": "https://github.com/xyzzyapps/otto",
+      "homepage": "https://xyzzyapps.github.io/otto/",
+      "githubPage": "https://xyzzyapps.github.io/otto/",
+      "hasGithubPage": true,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-11-05T09:32:24Z",
+      "updatedAt": "2026-11-05T13:05:04Z",
+      "tags": [
+        "C",
+        "compiler"
+      ],
+      "featured": true
+    },
+    {
+      "name": "informc",
+      "description": "Translate a C subset through Grammatical Framework.",
+      "category": "systems",
+      "language": "Python",
+      "stars": 0,
+      "url": "https://github.com/xyzzyapps/informc",
+      "homepage": "",
+      "githubPage": null,
+      "hasGithubPage": false,
+      "isFork": false,
+      "isArchived": false,
+      "createdAt": "2026-11-05T11:28:56Z",
+      "updatedAt": "2026-11-05T11:29:08Z",
+      "tags": [
+        "Python"
+      ],
+      "featured": false
     },
     {
       "name": "preforth",
@@ -157,27 +392,6 @@
       "featured": true
     },
     {
-      "name": "raptor",
-      "description": "A Perl5 subset of Raku in Golang over Moar-vm in go",
-      "category": "compilers",
-      "language": "Go",
-      "stars": 8,
-      "url": "https://github.com/xyzzyapps/raptor",
-      "homepage": "https://xyzzyapps.github.io/raptor/",
-      "githubPage": "https://xyzzyapps.github.io/raptor/",
-      "hasGithubPage": true,
-      "isFork": false,
-      "isArchived": false,
-      "createdAt": "2026-08-13T19:54:40Z",
-      "updatedAt": "2026-10-29T10:23:54Z",
-      "tags": [
-        "Go",
-        "compiler",
-        "popular"
-      ],
-      "featured": true
-    },
-    {
       "name": "spear",
       "description": "Spear - A papercut hoplite duel for X Player Cards",
       "category": "sim_games",
@@ -235,26 +449,6 @@
         "literate-code"
       ],
       "featured": false
-    },
-    {
-      "name": "fftechno",
-      "description": "Hardgroove techno synthesized entirely with ffmpeg + an ASCII/BW VapourSynth video (PolyForm Noncommercial).",
-      "category": "audio_video",
-      "language": "Python",
-      "stars": 5,
-      "url": "https://github.com/xyzzyapps/fftechno",
-      "homepage": "",
-      "githubPage": null,
-      "hasGithubPage": false,
-      "isFork": false,
-      "isArchived": false,
-      "createdAt": "2026-10-10T17:53:19Z",
-      "updatedAt": "2026-10-26T05:48:10Z",
-      "tags": [
-        "Python",
-        "popular"
-      ],
-      "featured": true
     },
     {
       "name": "flatvc",
@@ -646,26 +840,6 @@
         "literate-code"
       ],
       "featured": true
-    },
-    {
-      "name": "tornedo",
-      "description": "Cyclone-like memory-safe systems programming language",
-      "category": "compilers",
-      "language": "Go",
-      "stars": 0,
-      "url": "https://github.com/xyzzyapps/tornedo",
-      "homepage": "",
-      "githubPage": null,
-      "hasGithubPage": false,
-      "isFork": false,
-      "isArchived": false,
-      "createdAt": "2026-08-21T16:51:07Z",
-      "updatedAt": "2026-09-13T16:49:31Z",
-      "tags": [
-        "Go",
-        "compiler"
-      ],
-      "featured": false
     },
     {
       "name": "faiku",
@@ -1399,26 +1573,6 @@
         "Shell"
       ],
       "featured": false
-    },
-    {
-      "name": "rasm",
-      "description": "Macros on nasm for readable assembly",
-      "category": "systems",
-      "language": "Assembly",
-      "stars": 12,
-      "url": "https://github.com/xyzzyapps/rasm",
-      "homepage": "",
-      "githubPage": null,
-      "hasGithubPage": false,
-      "isFork": false,
-      "isArchived": false,
-      "createdAt": "2026-08-06T12:53:39Z",
-      "updatedAt": "2026-09-26T12:27:25Z",
-      "tags": [
-        "Assembly",
-        "popular"
-      ],
-      "featured": true
     },
     {
       "name": "posixlab",
